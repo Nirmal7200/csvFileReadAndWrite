@@ -1,0 +1,18 @@
+2025-08-25T21:57:47.115+05:30  INFO 5428 --- [readcsvfile] [restartedMain] c.example.demo.ReadcsvfileApplication    : Starting ReadcsvfileApplication using Java 21.0.4 with PID 5428 (C:\Users\nirma\OneDrive\Desktop\readcsv\demo\target\classes started by nirma in C:\Users\nirma\OneDrive\Desktop\readcsv\demo)
+2025-08-25T21:57:47.121+05:30 DEBUG 5428 --- [readcsvfile] [restartedMain] c.example.demo.ReadcsvfileApplication    : Running with Spring Boot v3.5.5, Spring v6.2.10
+2025-08-25T21:57:47.123+05:30  INFO 5428 --- [readcsvfile] [restartedMain] c.example.demo.ReadcsvfileApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-25T21:57:47.252+05:30  INFO 5428 --- [readcsvfile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-25T21:57:47.252+05:30  INFO 5428 --- [readcsvfile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-25T21:57:49.697+05:30  INFO 5428 --- [readcsvfile] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-25T21:57:49.766+05:30  INFO 5428 --- [readcsvfile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-25T21:57:49.768+05:30  INFO 5428 --- [readcsvfile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-08-25T21:57:49.872+05:30  INFO 5428 --- [readcsvfile] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-25T21:57:49.872+05:30  INFO 5428 --- [readcsvfile] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2618 ms
+2025-08-25T21:57:51.026+05:30  INFO 5428 --- [readcsvfile] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-25T21:57:51.086+05:30  INFO 5428 --- [readcsvfile] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-25T21:57:51.102+05:30  INFO 5428 --- [readcsvfile] [restartedMain] c.example.demo.ReadcsvfileApplication    : Started ReadcsvfileApplication in 5.098 seconds (process running for 6.023)
+2025-08-25T21:58:09.702+05:30  INFO 5428 --- [readcsvfile] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-25T21:58:09.706+05:30  INFO 5428 --- [readcsvfile] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-25T21:58:09.714+05:30  INFO 5428 --- [readcsvfile] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2025-08-25T21:58:09.821+05:30  INFO 5428 --- [readcsvfile] [http-nio-8080-exec-1] com.example.demo.VisitorsService         : Reading CSV file...
+2025-08-25T21:58:10.398+05:30  INFO 5428 --- [readcsvfile] [http-nio-8080-exec-1] com.example.demo.VisitorsService         : Loaded 10001 visitors from CSV
